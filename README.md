@@ -1,5 +1,11 @@
 # Open Canvas
 
+## Author
+
+This experimental fork is maintained by Lawrence Rogers, an artist exploring the intersection of AI and creative tools.
+
+---
+
 [TRY IT OUT HERE](https://opencanvas.langchain.com/)
 
 ![Screenshot of app](./static/screenshot.png)
